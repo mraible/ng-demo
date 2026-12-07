@@ -1294,7 +1294,7 @@ You can also install https://www.npmjs.com/package/concurrently[concurrently] so
 
 [source,shell]
 ----
-npm install -D --save-exact concurrently@10.0.7
+npm install -D --save-exact concurrently@10.1.0
 ----
 
 Then, add a `cy:run` script to your `package.json`:

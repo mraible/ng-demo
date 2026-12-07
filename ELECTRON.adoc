@@ -41,7 +41,7 @@ Install Electron.
 
 [source,shell]
 ----
-npm install -D --save-exact electron@45.5.0
+npm install -D --save-exact electron@45.6.1
 ----
 
 An Electron app has a _main process_, which runs in Node.js and creates windows, and _renderer processes_, which display web pages in those windows. Create a `main.js` file in your project's root directory for the main process.
@@ -152,9 +152,9 @@ diff --git a/package.json b/package.json
    "packageManager": "npm@11.13.0",
 @@ -34,6 +36,7 @@
      "@vitest/coverage-v8": "5.1.2",
-     "concurrently": "10.0.7",
+     "concurrently": "10.1.0",
      "cypress": "16.5.0",
-+    "electron": "45.5.0",
++    "electron": "45.6.1",
      "jsdom": "31.0.1",
      "prettier": "3.10.2",
      "typescript": "6.0.3",
@@ -216,9 +216,9 @@ diff --git a/package.json b/package.json
    "private": true,
    "packageManager": "npm@11.13.0",
 @@ -37,6 +54,7 @@
-     "concurrently": "10.0.7",
+     "concurrently": "10.1.0",
      "cypress": "16.5.0",
-     "electron": "45.5.0",
+     "electron": "45.6.1",
 +    "electron-builder": "26.18.0",
      "jsdom": "31.0.1",
      "prettier": "3.10.2",
