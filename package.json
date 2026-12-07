@@ -32,7 +32,7 @@
     "@angular/compiler-cli": "22.3.2",
     "@cypress/schematic": "6.0.0",
     "@vitest/coverage-v8": "5.1.2",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "cypress": "16.5.0",
     "jsdom": "31.0.1",
     "prettier": "3.10.2",
