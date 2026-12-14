@@ -155,7 +155,7 @@ diff --git a/package.json b/package.json
      "concurrently": "10.1.0",
      "cypress": "16.5.0",
 +    "electron": "45.6.1",
-     "jsdom": "31.0.1",
+     "jsdom": "31.2.0",
      "prettier": "3.10.2",
      "typescript": "6.0.3",
 ----
@@ -220,7 +220,7 @@ diff --git a/package.json b/package.json
      "cypress": "16.5.0",
      "electron": "45.6.1",
 +    "electron-builder": "26.18.0",
-     "jsdom": "31.0.1",
+     "jsdom": "31.2.0",
      "prettier": "3.10.2",
      "typescript": "6.0.3",
 ----
