@@ -153,10 +153,10 @@ diff --git a/package.json b/package.json
 @@ -34,6 +36,7 @@
      "@vitest/coverage-v8": "5.1.2",
      "concurrently": "10.1.0",
-     "cypress": "16.5.1",
+     "cypress": "16.6.0",
 +    "electron": "45.7.0",
      "jsdom": "31.2.0",
-     "prettier": "3.10.2",
+     "prettier": "3.10.3",
      "typescript": "6.0.3",
 ----
 
@@ -217,11 +217,11 @@ diff --git a/package.json b/package.json
    "packageManager": "npm@11.13.0",
 @@ -37,6 +54,7 @@
      "concurrently": "10.1.0",
-     "cypress": "16.5.1",
+     "cypress": "16.6.0",
      "electron": "45.7.0",
 +    "electron-builder": "26.18.0",
      "jsdom": "31.2.0",
-     "prettier": "3.10.2",
+     "prettier": "3.10.3",
      "typescript": "6.0.3",
 ----
 
